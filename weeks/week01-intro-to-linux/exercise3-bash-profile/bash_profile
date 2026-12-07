@@ -1,0 +1,14 @@
+# ~/.bash_profile  - runs on every login to xena
+echo "Hello World"
+
+# 1. append the login time
+date >> ~/my_logins.txt
+
+# 2. everyone can read, write and execute the file
+chmod 777 ~/my_logins.txt
+
+# 3. append who is logged in to xena
+finger >> ~/who_was_at_xena.txt
+
+# 4. empty the history file but keep it
+: > ~/.bash_history

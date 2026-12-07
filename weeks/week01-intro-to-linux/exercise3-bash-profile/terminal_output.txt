@@ -1,0 +1,11 @@
+selvarab@xena:~$ cat .bash_profile
+echo "Hello World"
+date | cat > my_login.txt
+finger | cat >> activity.txt
+cat my_login.txt >> all_logins.txt
+
+echo "" > ~/.bash_history
+selvarab@xena:~$ echo "Hello World"
+date | cat > my_login.txt
+finger | cat >> activity.txt
+cat my_login.txt >> all_logins.txt
